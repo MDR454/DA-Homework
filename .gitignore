@@ -1,0 +1,8 @@
+# Игнорировать виртуальное окружение
+.venv/
+venv/
+env/
+
+# Игнорировать временные файлы Python и Jupyter
+__pycache__/
+.ipynb_checkpoints/
